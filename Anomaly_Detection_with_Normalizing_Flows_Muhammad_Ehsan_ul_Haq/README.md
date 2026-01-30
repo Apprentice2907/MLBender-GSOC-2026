@@ -112,7 +112,39 @@ There's a requirement.txt file with the packages required to run this project. A
 <!-- USAGE EXAMPLES -->
 ## Dataset
 
-[LHC Olympics R and D Anomaly Detection]() dataset was used. Although I made some modifications to it. In order to access the variant used in this repository please go to the [google drive folder](https://drive.google.com/drive/u/1/folders/1OkIPaDb25JooMULL0U5uzfqHfr2ZamDw).
+This project requires the following dataset file to run the training code:
+Datasets/events_anomalydetection_tiny_table.h5
+
+
+The dataset is **not included in this repository** to keep it lightweight.
+
+### Dataset source
+
+The data used in this project is based on the  
+**LHC Olympics R&D Anomaly Detection dataset**, with additional preprocessing
+performed by the original authors.
+
+At the moment, the exact processed `.h5` file used by this repository is
+**not publicly hosted**.
+
+### How to obtain or recreate the dataset
+
+To obtain or recreate the dataset, you can:
+
+1. Refer to the official LHC Olympics dataset:
+   https://lhcolympics.web.cern.ch/
+
+2. Follow the data preprocessing described in the project documentation
+   and notebooks provided by the authors.
+
+3. If you are unable to reproduce the dataset, please open an issue or
+   contact the original authors to request access to the processed file.
+
+### Note
+
+If the dataset file is missing, the training script will exit with a clear
+error message instead of crashing.
+
 
 
 
